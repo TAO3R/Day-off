@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b8af5fc1342da4a4b804fd659c9b4dcd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - swatter: {fileID: 2800000, guid: 6ddbc6e67d2912f44acea8d00dbfecd5, type: 3}
+  - hand: {instanceID: 0}
+  - dishcloth: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
